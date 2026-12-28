@@ -1,4 +1,4 @@
-{% set version = "0.12.0" %}
+{% set version = "0.12.1" %}
 
 package:
   name: rustic
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/rustic-rs/rustic/archive/v{{ version }}.tar.gz
-  sha256: 41c496bee7dcfad0922d4d9e760be19f713ffaaa55fe92716943ca3ecc62d26e
+  sha256: acf94079c95436066ebbb2a2626c1535aa6470cbc32c2f7ec82c44de70fa616b
 
 build:
   number: 0
